@@ -76,3 +76,10 @@ game/
 ├── images/             # cenários, personagens e criaturas
 └── audio/              # músicas e efeitos sonoros
 ```
+
+## Licença
+
+- **Código:** [MIT](LICENSE). Pode usar, modificar e distribuir livremente.
+- **Personagens, história, mundo e artes originais:** [CC BY-NC 4.0](LICENSE-CONTENT.md). Pode usar e adaptar com crédito, mas é **proibido comercializar** sem permissão do autor.
+
+Músicas, efeitos sonoros e outros materiais de terceiros seguem as licenças de seus donos.
