@@ -6,7 +6,7 @@ Visual novel curta feita em [Ren'Py](https://www.renpy.org/), com escolhas, comb
 
 ## Sobre o projeto
 
-O Ren'Py Challenge é um projeto de estudo de Ren'Py e Python. O desafio é criar uma história completa, com começo, meio e fim, usando material original. As exceções são as músicas, livres de direitos autorais, e os cenários, feitos a partir de imagens editadas.
+O Ren'Py Challenge é um projeto de estudo de Ren'Py e Python. O desafio é criar uma história completa, com começo, meio e fim, usando material original. As exceções são as músicas, livres de direitos autorais, e os cenários, feitos a partir de imagens editadas. Alguns personagens são baseados em personagens de outras obras, como a Makima (*Chainsaw Man*) e personagens de *Fate/Grand Order*.
 
 ## História
 
@@ -81,5 +81,7 @@ game/
 
 - **Código:** [MIT](LICENSE). Pode usar, modificar e distribuir livremente.
 - **Personagens, história, mundo e artes originais:** [CC BY-NC 4.0](LICENSE-CONTENT.md). Pode usar e adaptar com crédito, mas é **proibido comercializar** sem permissão do autor.
+
+O uso comercial não é permitido também porque alguns personagens são baseados em obras de terceiros, como *Chainsaw Man* e *Fate/Grand Order*. Os direitos sobre os personagens originais são de seus respectivos donos, e este projeto não tem vínculo com eles.
 
 Músicas, efeitos sonoros e outros materiais de terceiros seguem as licenças de seus donos.
