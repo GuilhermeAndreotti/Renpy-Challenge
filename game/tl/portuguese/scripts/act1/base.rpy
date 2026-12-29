@@ -18,7 +18,7 @@ translate portuguese base_eccb3080:
 translate portuguese base_62203f7e:
 
     # "???" "DIE!! DUMB CREATURE WITH JUST 60 PERCENT OF WATER!"
-    "???" "MORRA CRIATURA INFELIZ COM APENAS 60% DE ÁGUA, SEU INÚTIL!"
+    "???" "MORRA CRIATURA INFELIZ COM APENAS 60%% DE ÁGUA, SEU INÚTIL!"
 
 # game/scripts/act1/base.rpy:18
 translate portuguese base_b37061a1:
